@@ -1,0 +1,8 @@
+*
+!/*.py
+!requirements.txt
+!routers/
+!routers/*.py
+**/__pycache__
+**/*.db*
+**/.env*
